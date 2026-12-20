@@ -1,3 +1,4 @@
+//Client code for Shop assignment:tests Product, Customer, and Shop classes.
 package Shop;
 
 import java.util.Scanner;
